@@ -1,4 +1,6 @@
-import React from 'react';
+import { Menu} from 'lucide-react';
+import React, { useState } from 'react';
+import { X } from 'lucide-react';
 
 const urls = [
   {
@@ -30,12 +32,31 @@ const urls = [
 
 
 const NavBar = () => {
+    const [open ,setOpen] = useState(false);
+    const links =  urls.map(route => <li className=' list-none ' ><a href={route.urls}>{route.name}</a></li>)
+
+
     return (
-       <header>
-        <nav className='flex gap-10'>
+       <header className='navbar bg-base-200  py-5 flex border'>
+        <nav className='flex justify-between border'>
+
+            <span onClick={() => setOpen(!open)} className='md:hidden lg:hidden sm:block'>
+                { open ? <X /> : <Menu />}
+                
+            </span>
+            <ul className= {`md:hidden lg:hidden absolute duration:1000 bg-amber-300 top-8 left-0  text-center duration-500 ${open ? 'left-0 top-30' : 'left-[-100%]' } `}>
+              {links}
+            </ul>
+            
+                <h3 className='block '>MyNavbar</h3>
+       <ul className='hidden md:flex lg:flex border lg:justify-between'>
+            
         {
-            urls.map(route => <li className='mr-10 list-none ' ><a href={route.urls}>{route.name}</a></li>)
+          urls.map(route => <li className=' list-none flex justify-between' ><a href={route.path}>{route.name}</a></li>)
+
         }
+       </ul>
+        <button className='btn'>Sign In</button>
 
 
 
@@ -43,12 +64,7 @@ const NavBar = () => {
 
 
 
-            {/* <ul className='flex '>
-                <li className='mr-10 ' ><a href="#">Home</a></li>
-                <li className='mr-10 ' ><a href="#">About</a></li>
-                <li className='mr-10 ' ><a href="#">Services</a></li>
-                <li className='mr-10 ' ><a href="#">Contact</a></li>
-            </ul> */}
+            
 
         </nav>
 

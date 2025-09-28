@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Reader",
+    "price": "$5/month",
+    "description": "Perfect for casual readers who buy a few books per month.",
+    "features": [
+      "Buy up to 3 eBooks per month",
+      "Access to free classic titles",
+      "Basic customer support",
+      "Sync reading progress across devices",
+      "Limited offline reading mode"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Reader",
+    "price": "$12/month",
+    "description": "Ideal for regular readers who enjoy more variety.",
+    "features": [
+      "Buy up to 8 eBooks per month",
+      "10% discount on physical book orders",
+      "Early access to new releases",
+      "Priority customer support",
+      "Personalized book recommendations",
+      "Access to members-only book club"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Reader",
+    "price": "$20/month",
+    "description": "Best for book lovers who want unlimited access.",
+    "features": [
+      "Unlimited eBook downloads",
+      "Free monthly audiobook",
+      "20% discount on physical books",
+      "Exclusive members-only content",
+      "24/7 premium customer support",
+      "Advanced reading analytics (track time & progress)",
+      "Offline mode with unlimited downloads",
+      "Exclusive author interviews & events"
+    ]
+  }
+]

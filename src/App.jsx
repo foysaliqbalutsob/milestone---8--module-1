@@ -1,12 +1,17 @@
 
+import { Suspense } from 'react'
 import './App.css'
 import DaisyNav from './Component/DaisyNav'
 import NavBar from './Component/NavBar/NavBar'
+import PricingOption from './Component/PricingOPtions/PricingOption'
+
+
+const priceOption = fetch('pricePlan.json').then(res =>res.json())
 
 function App() {
   return (
     <>
-    <DaisyNav></DaisyNav>
+    {/* <DaisyNav></DaisyNav> */}
     <NavBar></NavBar>
 
 
@@ -28,6 +33,14 @@ function App() {
     </div>
   </div>
 </div>
+<Suspense fallback ={<span className="loading loading-bars loading-lg">
+</span>
+}>
+  <PricingOption priceOption  ={priceOption } ></PricingOption>
+
+
+
+</Suspense>
       
     </>
   )
